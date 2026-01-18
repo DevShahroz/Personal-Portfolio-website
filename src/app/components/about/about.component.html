@@ -1,0 +1,61 @@
+<section id="about" class="section-container">
+    <div class="max-w-6xl mx-auto">
+        <!-- Section Header -->
+        <div class="text-center mb-16 animate-fade-in-up">
+            <h2 class="section-title text-gradient">About Me</h2>
+            <p class="text-xl text-gray-300 mt-4 max-w-3xl mx-auto">
+                A passionate developer dedicated to creating exceptional digital experiences
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <!-- Left Column - Bio -->
+            <div class="animate-slide-in-right">
+                <div class="card">
+                    <h3 class="text-2xl md:text-3xl font-display font-bold mb-4 text-primary-400">
+                        Who I Am
+                    </h3>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        I'm a full-stack developer with a passion for building modern, scalable web applications.
+                        With several years of experience in the industry, I specialize in creating seamless user
+                        experiences
+                        and robust backend systems.
+                    </p>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        My journey in web development started with a curiosity about how things work under the hood.
+                        Today, I combine technical expertise with creative problem-solving to deliver solutions that
+                        not only meet requirements but exceed expectations.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed">
+                        When I'm not coding, you'll find me exploring new technologies, contributing to open-source
+                        projects, or sharing knowledge with the developer community.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Column - Skills -->
+            <div class="animate-fade-in">
+                <div class="card">
+                    <h3 class="text-2xl md:text-3xl font-display font-bold mb-6 text-accent-400">
+                        Technical Skills
+                    </h3>
+                    <div class="space-y-4">
+                        @for (skill of skills; track skill.name) {
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-200 font-medium">{{ skill.name }}</span>
+                                <span class="text-gray-400">{{ skill.level }}%</span>
+                            </div>
+                            <div class="w-full bg-white/10 rounded-full h-2.5 overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full transition-all duration-1000 ease-out"
+                                    [style.width.%]="skill.level">
+                                </div>
+                            </div>
+                        </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
