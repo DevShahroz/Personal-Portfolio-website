@@ -57,7 +57,7 @@ export class ContactComponent {
                     from_email: this.contactForm.value.email,
                     subject: this.contactForm.value.subject,
                     message: this.contactForm.value.message,
-                    to_name: 'Your Name' // Replace with your name
+                    to_name: 'Shahroz'
                 },
                 this.emailJsConfig.publicKey
             );

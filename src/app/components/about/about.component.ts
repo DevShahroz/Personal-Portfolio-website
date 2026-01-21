@@ -10,11 +10,10 @@ import { CommonModule } from '@angular/common';
 export class AboutComponent {
     skills = [
         { name: 'Angular', level: 90 },
-        { name: 'TypeScript', level: 88 },
-        { name: 'Node.js', level: 85 },
-        { name: 'Tailwind CSS', level: 92 },
+        { name: 'TypeScript', level: 90 },
+        { name: 'Node.js', level: 80 },
+        { name: 'Tailwind CSS', level: 90 },
         { name: 'MongoDB', level: 80 },
-        { name: 'PostgreSQL', level: 82 },
         { name: 'Docker', level: 75 },
         { name: 'AWS', level: 70 }
     ];
